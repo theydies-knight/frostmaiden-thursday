@@ -17,30 +17,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Grenze Gotisch
+      body: Literata
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#F4F8FA"
+        lightgray: "#E1EBF0"
+        gray: "#526874"
+        darkgray: "#263945"
+        dark: "#132B3A"
+        secondary: "#315F7A"
+        tertiary: "#3B687C"
+        highlight: rgba(93, 143, 166, 0.16)
+        textHighlight: "#E8C66A33"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#111A24"
+        lightgray: "#202D39"
+        gray: "#A5B5C0"
+        darkgray: "#DCE7ED"
+        dark: "#F1F6F8"
+        secondary: "#8EC7E0"
+        tertiary: "#A9D6E4"
+        highlight: rgba(111, 168, 193, 0.18)
+        textHighlight: "#E8C66A33"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -72,6 +72,15 @@ plugins:
     options:
       enableInHtmlEmbed: false
       enableCheckbox: true
+      comments: true
+      highlight: true
+      wikilinks: true
+      callouts: true
+      mermaid: true
+      parseTags: true
+      parseBlockReferences: true
+      enableYouTubeEmbed: true
+      enableVideoEmbed: true
     order: 40
   - source: "@quartz-community/table-of-contents"
     enabled: true
@@ -117,6 +126,9 @@ plugins:
     enabled: true
   - source: "@quartz-community/folder-page"
     enabled: true
+    options:
+      showFolderCount: false
+      showSubfolders: true
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"
@@ -189,7 +201,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: "@quartz-community/footer"
-    enabled: true
+    enabled: false
     options:
       links:
         GitHub: https://github.com/jackyzha0/quartz

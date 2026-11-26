@@ -1,3 +1,7 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+.page>#quartz-body .center>article {
+    max-width: 65ch !important; // Or a fixed pixel value like 680px
+    margin: 0 auto;
+}
